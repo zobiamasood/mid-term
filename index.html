@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>my website</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  </head>
+  <body>
+ <!--navbar section-->
+ <div class="container">
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#"><h1><span>T</span>ravel</h1></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="#book-section">Book</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="#package">Package</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="#service">Service</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="#gallery">Gallery</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="#about us">About us</a>
+                </li>
+
+            </ul>
+            <form class="d-flex" role="search">
+                <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                <button class="btn btn-outline" type="submit">Search</button>
+            </form>
+        </div>
+    </div>
+</nav>
+ </div>
+<!--banner section-->
+<div class="top-banner">
+    <div class="heading-section">
+        <h2>Welcome to Home</h2>
+        <h1>Visit <span>Turkey</span></h1>
+    </div>
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit.</p>
+    <button class="btn-section">book place</button>
+</div>
+<!--book section-->
+<div class="book-section">
+    <div class="container">
+        <div class="book-content">
+            <h1><span>B</span>ook</h1>
+        </div>
+        <div class="row">
+            <div class="col-12 col-sm-12 col-md-6 col-lg-6" >
+             <div data-aos="fade-right" data-aos-duration="1500">
+                <img src="https://shahbaz-travel-app.netlify.app/image/card4.avif" class="book-img" alt="....">
+            </div>
+            </div>
+
+            <div class="col-12 col-sm-12 col-md-6 col-lg-6">
+                <form action="#">
+                    <input type="text" class="form-content" placeholder="where to">
+                    <br>
+                    <input type="text" class="form-content" placeholder="how many" required>
+                    <br>
+                    <input type="date" class="form-content" placeholder="arrival" required>
+                    <br>
+                    <input type="date" class="form-content" placeholder="leaving" required>
+                    <br>
+                    <textarea class="form-content" rows="5" name="text"
+                        placeholder="Enter your name and details"></textarea>
+                    <br>
+                    <input type="submit" value="book now" class="submit" required>
+                </form>
+                <br>
+            
+            </div>
+        </div>
+    </div>
+</div>
+<!--package section-1-->
+<div class="package-section">
+    <div class="container">
+        <div class="package-content">
+            <h1><span>P</span>ackage</h1>
+        </div>
+        <div class="row">
+            <div class="col-12 col-sm-12 col-md-4 col-lg-4">
+                <div data-aos="fade-right" data-aos-duration="1500">
+                    <div class="card" style="width: 20rem;">
+                        <img src="https://shahbaz-travel-app.netlify.app/image/United-Kingdom.jpg" class="card-img-top"
+                            alt="...">
+
+                        <div class="card-body">
+                            <h3 class="card-title"> United Kingdom</h3>
+                            <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                                <br>
+                                <br>
+
+                                <i class="fa-solid fa-star icon-style"></i>
+                                <i class="fa-solid fa-star icon-style"></i>
+                                <i class="fa-solid fa-star icon-style"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <br>
+                                Price:$500
+                            </p>
+                            <a href="#" class="btn btn-warning">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-12 col-md-4 col-lg-4">
+                <div class="card" style="width: 20rem;">
+                    <img src="https://shahbaz-travel-app.netlify.app/image/australia.jpg" class="card-img-top"
+                        alt="...">
+                    <div class="card-body">
+                        <h3 class="card-title">Australia</h3>
+                        <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                            <br>
+                            <br>
+                            <i class="fa-solid fa-star icon-style"></i>
+                            <i class="fa-solid fa-star icon-style"></i>
+                            <i class="fa-solid fa-star icon-style"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <br>
+                            Price:$500
+                        </p>
+                        <a href="#" class="btn btn-warning">Book Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-12 col-md-4 col-lg-4">
+                <div data-aos="fade-left" data-aos-duration="1500">
+                    <div class="card" style="width: 20rem;">
+                        <img src="https://shahbaz-travel-app.netlify.app/image/pakistan.jpg" class="card-img-top"
+                            alt="...">
+                        <div class="card-body">
+                            <h3 class="card-title">Pakistan</h3>
+                            <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                                <br>
+                                <br>
+
+                                <i class="fa-solid fa-star icon-style"></i>
+                                <i class="fa-solid fa-star icon-style"></i>
+                                <i class="fa-solid fa-star icon-style"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <br>
+                                Price:$500
+
+                            </p>
+                            <a href="#" class="btn btn-warning">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+  <!--package section-2-->
+  <div class="package-section">
+    <div class="container">
+        <div class="package-content">
+            <h1><span>P</span>ackage</h1>
+        </div>
+        <div class="row">
+            <div class="col-12 col-sm-12 col-md-4 col-lg-4">
+                <div data-aos="fade-right" data-aos-duration="1500">
+                    <div class="card" style="width: 20rem;">
+                        <img src="https://shahbaz-travel-app.netlify.app/image/france.jpg" class="card-img-top"
+                            alt="...">
+
+                        <div class="card-body">
+                            <h3 class="card-title">France</h3>
+                            <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                                <br>
+                                <br>
+
+                                <i class="fa-solid fa-star icon-style"></i>
+                                <i class="fa-solid fa-star icon-style"></i>
+                                <i class="fa-solid fa-star icon-style"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <br>
+                                Price:$500
+                            </p>
+                            <a href="#" class="btn btn-warning">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-12 col-md-4 col-lg-4">
+                <div class="card" style="width: 20rem;">
+                    <img src="https://shahbaz-travel-app.netlify.app/image/italy.avif" class="card-img-top"
+                        alt="...">
+                    <div class="card-body">
+                        <h3 class="card-title">Italy</h3>
+                        <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                            <br>
+                            <br>
+                            <i class="fa-solid fa-star icon-style"></i>
+                            <i class="fa-solid fa-star icon-style"></i>
+                            <i class="fa-solid fa-star icon-style"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <br>
+                            Price:$500
+                        </p>
+                        <a href="#" class="btn btn-warning">Book Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-12 col-md-4 col-lg-4">
+                <div data-aos="fade-left" data-aos-duration="1500">
+                    <div class="card" style="width: 20rem;">
+                        <img src="https://shahbaz-travel-app.netlify.app/image/newzealan.jpg" class="card-img-top"
+                            alt="...">
+                        <div class="card-body">
+                            <h3 class="card-title">New Zealand</h3>
+                            <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                                <br>
+                                <br>
+                                <i class="fa-solid fa-star icon-style"></i>
+                                <i class="fa-solid fa-star icon-style"></i>
+                                <i class="fa-solid fa-star icon-style"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <br>
+                                Price:$500
+
+                            </p>
+                            <a href="#" class="btn btn-warning">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!--sevices section-->
+<div class="service-section">
+    <div class="container">
+        <div class="service-content">
+            <h1><span>S</span>ervices</h1>
+        </div>
+        <div class="row">
+            <div class="col-12 col-sm-12 col-md-4 col-lg-4">
+                <div class="card" style="width: 20rem;">
+                    <i class="fa-solid fa-hotel icon"></i>
+                    <div class="card-body">
+                        <h3 class="card-title">Affordable Hotel</h3>
+                        <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque incidunt recusandae at ducimus error. Consectetur.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-12 col-md-4 col-lg-4">
+                <div class="card" style="width: 20rem;">
+                    <i class="fa-solid fa-utensils icon"></i>
+                    <div class="card-body">
+                        <h3 class="card-title">Food and Drink</h3>
+                        <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque incidunt recusandae at ducimus error. Consectetur.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-12 col-md-4 col-lg-4">
+                <div class="card" style="width: 20rem;">
+                    <i class="fa-solid fa-bullhorn icon"></i>
+                    <div class="card-body">
+                        <h3 class="card-title">Safety Guide</h3>
+                        <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque incidunt recusandae at ducimus error. Consectetur.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!--services section-2-->
+<div class="service-section">
+    <div class="container">
+        <div class="service-content">
+            <h1><span>S</span>ervices</h1>
+        </div>
+        <div class="row">
+            <div class="col-12 col-sm-12 col-md-4 col-lg-4">
+                <div class="card" style="width: 20rem;">
+                    <i class="fa-solid fa-earth-asia icon"></i>
+
+                    <div class="card-body">
+                        <h3 class="card-title">Around the World</h3>
+                        <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque incidunt recusandae at ducimus error. Consectetur.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-12 col-md-4 col-lg-4">
+                <div class="card" style="width: 20rem;">
+                    <i class="fa-solid fa-plane icon"></i>
+
+                    <div class="card-body">
+                        <h3 class="card-title">Fastest Travel</h3>
+                        <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque incidunt recusandae at ducimus error. Consectetur.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-12 col-md-4 col-lg-4">
+                <div class="card" style="width: 20rem;">
+                    <i class="fa-solid fa-person-hiking icon"></i>
+                    <div class="card-body">
+                        <h3 class="card-title">Adventures</h3>
+                        <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque incidunt recusandae at ducimus error. Consectetur.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!--gallery section-1-->
+<div class="gallery-section">
+    <div class="container">
+        <div class="gallery-content">
+            <h1><span>G</span>allery</h1>
+        </div>
+        <div class="row">
+            <div class="col-12 col-sm-12 col-md-4 col-lg-4">
+                <div data-aos="fade-right" data-aos-duration="2000">
+                    <div class="card" style="width: 22rem;">
+                        <img src="https://shahbaz-travel-app.netlify.app/image/g1.jpg" class="card-img-top" alt="...">
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-12 col-md-4 col-lg-4">
+                <div class="card" style="width: 22rem;">
+                    <img src="https://shahbaz-travel-app.netlify.app/image/g2.jpg" class="card-img-top" alt="...">
+                </div>
+            </div>
+            <div class="col-12 col-sm-12 col-md-4 col-lg-4">
+                <div data-aos="fade-left" data-aos-duration="2000">
+                    <div class="card" style="width: 22rem;">
+                        <img src="https://shahbaz-travel-app.netlify.app/image/g3.jpg" class="card-img-top" alt="...">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!--gallery section-2-->
+<div class="gallery-section">
+    <div class="container">
+        <div class="gallery-content">
+            <h1><span>G</span>allery</h1>
+        </div>
+        <div class="row">
+            <div class="col-12 col-sm-12 col-md-4 col-lg-4">
+                <div data-aos="fade-right" data-aos-duration="2000">
+                    <div class="card" style="width: 22rem;">
+                        <img src="https://shahbaz-travel-app.netlify.app/image/g1.jpg" class="card-img-top" alt="...">
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-12 col-md-4 col-lg-4">
+                <div class="card" style="width: 22rem;">
+                    <img src="https://shahbaz-travel-app.netlify.app/image/g2.jpg" class="card-img-top" alt="...">
+                </div>
+            </div>
+            <div class="col-12 col-sm-12 col-md-4 col-lg-4">
+                <div data-aos="fade-left" data-aos-duration="2000">
+                    <div class="card" style="width: 22rem;">
+                        <img src="https://shahbaz-travel-app.netlify.app/image/g3.jpg" class="card-img-top" alt="...">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!--about us-->
+<div class="about-section">
+    <div class="container">
+        <div class="about-content">
+            <h1>About <span>Us</span></h1>
+        </div>
+        <div class="row">
+            <div class="col-12 col-sm-12 col-md-6 col-lg-6">
+                <div class="card" style="width: 32rem;">
+                    <img src="https://shahbaz-travel-app.netlify.app/image/map.jpg" class="card-img-top" alt="...">
+                </div>
+            </div>
+            <div class="col-12 col-sm-12 col-md-6 col-lg-6 about-col2">
+                <h2>How Travel Agency Work</h2>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Asperiores, saepe laudantium. Saepe nobis
+                    qui voluptate, vitae consequuntur error quidem cum officiis ducimus cumque adipisci ab temporibus
+                    sed deserunt ut
+                    <br> placeat.
+                </p>
+                <button id="about-btn">Read More ....</button>
+            </div>
+        </div>
+    </div>
+</div>
+        <!--footer section-->
+        <footer id="footer">
+            <div class="container">
+                <h1><span>T</span>ravel</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptates recusandae eum, praesentium autem dolorem
+                    id.</p>
+                <div class="links">
+                    <i class="fa-brands fa-twitter"></i>
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-linkedin"></i>
+                    <i class="fa-brands fa-pinterest"></i>
+                </div>
+                <div class="credit">
+                    <p>Designed By
+                        <a href="#">ZOBIA MASOOD</a>
+                    </p>
+                </div>
+                <div class="copyright">
+                    <p>© Copyright ZOBIA MASOOD.All right Reserved</p>
+                </div>
+            </div>
+        
+        </footer>
+  
+
+  
+       
+       
+
+        <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+        <script>
+            AOS.init(3000);
+        </script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+            crossorigin="anonymous"></script>
+        </body>
+        
+        </html>
