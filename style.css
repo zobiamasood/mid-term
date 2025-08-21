@@ -8,26 +8,8 @@
     --bs-breakpoint-xl: 1200px;
     --bs-breakpoint-xxl: 1400px;
 }
-@media (min-width:576px){
-    .container,.container-sm{
-        max-width: 540px;
-    }
-}
-@media (max-width:850px){
-    .top-banner{
-        background-position: 50% center;
-    }
-    p{
-        font-size: 0.9rem;
-    }
-    }
-    @media(max-width:450px){
-    .about-section .card img{
-        height: 30vh;
-        width: 250px;
-        
-    }
-}
+
+
 
 .navbar-brand span{
     color: yellow;
@@ -70,8 +52,8 @@
 .nav-link{
     display:block ;
     text-decoration: none;
-
 }
+
 /* top banner*/
 .top-banner{
     height: 90vh;
@@ -267,13 +249,18 @@ text-align: center;
     border-radius: 10px;
     cursor: pointer;
 }
-.gallery .card img{
+.gallery .card .img{
     border-radius: 10px;
 }
-.gallery-section .col-12:hover{
+.gallery-section .card img:hover{
     transition: 0.2s ease-in;
 }
 /* about us*/
+.about-section{
+    padding: 50px;
+    background-color: white;
+    margin-top: 50px;
+}
 .about-content h1{
     margin-top: 80px;
     font-weight:600 ;
@@ -285,27 +272,21 @@ text-align: center;
 }
 .about-section .row{
     margin-top: 30px;
+    display: flex;
+    flex-wrap: wrap;
 }
 .about-section h2{
     margin-top: 0;
-    font-weight: bolder;
+    font-weight: 600;
     letter-spacing: 1px;
     line-height: 1.2;
     font-family: 'roboto',sans-serif;
-}
-.about-section .row{
-    display:flex;
 }
 .about-section .card{
     border-radius: 10px;
 }
 .about-section .card img{
     border-radius: 10px;
-}
-.about-section h2{
-    font-weight: 600px;
-    letter-spacing: 1px;
-    line-height: 1.2;
 }
 .about-section p{
     font-weight: 500;
